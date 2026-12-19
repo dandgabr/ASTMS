@@ -1,0 +1,25 @@
+name: Bug report
+description: Report unexpected behavior in ASTMS or its development workflow.
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. For security vulnerabilities, use [private reporting](https://github.com/dandgabr/ASTMS/security/advisories/new). Redact sensitive information from logs."
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe the actual and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include commands or a minimal example where applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the affected commit, operating system, Rust version, or workflow run if relevant.

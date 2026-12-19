@@ -1,0 +1,8 @@
+rules:
+  - id: rust-disabled-tls-verification
+    languages: [rust]
+    severity: ERROR
+    message: Keep TLS certificate and hostname verification enabled.
+    pattern-either:
+      - pattern: $CLIENT.danger_accept_invalid_certs(true)
+      - pattern: $CLIENT.danger_accept_invalid_hostnames(true)

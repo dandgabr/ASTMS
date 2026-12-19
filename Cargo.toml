@@ -1,0 +1,11 @@
+[package]
+name = "astms"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only"
+publish = false
+repository = "https://github.com/dandgabr/ASTMS"
+description = "Rust package for the ASTMS project in early design."
+
+[lints.clippy]
+undocumented_unsafe_blocks = "warn"

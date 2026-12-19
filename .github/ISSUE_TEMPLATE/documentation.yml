@@ -1,0 +1,17 @@
+name: Documentation feedback
+description: Suggest a correction, clarification, or addition to project documentation.
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Relevant page or file
+      description: Provide a link or path, or describe where the information belongs.
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What should change?
+      description: Explain what is unclear, missing, or incorrect.
+    validations:
+      required: true

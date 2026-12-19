@@ -1,0 +1,20 @@
+name: Design or feature proposal
+description: Discuss a problem, possible feature, or direction for ASTMS.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: Describe who is affected and what outcome would help them.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed approach
+      description: Share a possible approach if you have one.
+  - type: textarea
+    id: questions
+    attributes:
+      label: Open questions and alternatives
+      description: List constraints, trade-offs, or decisions that need discussion.
